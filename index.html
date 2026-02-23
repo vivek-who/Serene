@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en" class="w-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Serene Heights - Experience Elevated Living</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/jpeg" href="Assets/Tab Logo.jpg">
+</head>
+
+<body class="w-full relative" style="overflow-x: clip;">
+
+    <!-- Hero Section -->
+    <section id="heroSection" class="sticky top-0 h-screen bg-[#1e293b] overflow-hidden z-0">
+        <!-- Background Images -->
+        <div class="hero-slide active absolute inset-0 bg-cover bg-center transition-opacity duration-1000"
+            style="background-image: url('Assets/Hero 2.png');"></div>
+        <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0"
+            style="background-image: url('Assets/Hero 1.png');"></div>
+        <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0"
+            style="background-image: url('Assets/Hero 3.png');"></div>
+
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Navbar -->
+        <nav class="absolute top-0 left-0 right-0 z-50">
+            <div class="max-w-[1600px] mx-auto px-8 lg:px-16 pt-8 pb-6">
+                <div class="flex items-center justify-between">
+                    <!-- Brand Name -->
+                    <div class="flex-shrink-0 flex items-center">
+                        <a href="#">
+                            <img src="Assets/logo.svg" alt="Serene Heights Logo"
+                                class="h-6 md:h-8 w-auto object-contain">
+                        </a>
+                    </div>
+
+                    <!-- Navigation Links -->
+                    <nav
+                        class="hidden lg:flex items-center space-x-10 xl:space-x-12 absolute left-1/2 transform -translate-x-1/2">
+                        <a href="#heroSection"
+                            class="text-white hover:text-white/70 transition-colors text-sm tracking-wide nav-link underline underline-offset-4 decoration-1">Home</a>
+                        <a href="#aboutUs"
+                            class="text-white/80 hover:text-white transition-colors text-sm tracking-wide nav-link underline underline-offset-4 decoration-1">About
+                            Us</a>
+                        <a href="#floorPlans"
+                            class="text-white/80 hover:text-white transition-colors text-sm tracking-wide nav-link underline underline-offset-4 decoration-1">Residences</a>
+                    </nav>
+
+                    <!-- Contact Info -->
+                    <div class="hidden lg:block text-right">
+                        <p class="text-white text-sm tracking-wide">Serene Heights Avenue, Prime Residential Zone</p>
+                        <p class="text-white text-sm font-light mt-1">+91 98765 43210</p>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="hamburgerBtn"
+                        class="lg:hidden w-10 h-10 flex flex-col items-center justify-center space-y-1.5 z-50">
+                        <span
+                            class="w-6 h-0.5 bg-white/80 transition-transform duration-300 transform origin-center"></span>
+                        <span class="w-6 h-0.5 bg-white/80 transition-opacity duration-300"></span>
+                        <span
+                            class="w-6 h-0.5 bg-white/80 transition-transform duration-300 transform origin-center"></span>
+                    </button>
+                </div>
+
+                <!-- Full Area Hamburger Overlay Menu -->
+                <div id="mobileMenu"
+                    class="fixed inset-0 bg-[#1e293b] z-40 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col px-8 pt-32 pb-12 lg:hidden">
+
+                    <!-- Navigation Links -->
+                    <nav class="flex flex-col space-y-5 mt-6">
+                        <a href="#heroSection"
+                            class="text-white text-3xl font-medium tracking-wide nav-link hover:text-white/70 transition-colors">Home</a>
+                        <a href="#aboutUs"
+                            class="text-white/80 text-3xl font-medium tracking-wide nav-link hover:text-white transition-colors">About
+                            Us</a>
+                        <a href="#floorPlans"
+                            class="text-white/80 text-3xl font-medium tracking-wide nav-link hover:text-white transition-colors">Residences</a>
+                        <a href="#"
+                            class="text-white/80 text-3xl font-medium tracking-wide nav-link hover:text-white transition-colors">Amenities</a>
+                        <a href="#"
+                            class="text-white/80 text-3xl font-medium tracking-wide nav-link hover:text-white transition-colors">Contact</a>
+                    </nav>
+
+                    <!-- Contact Info at bottom -->
+                    <div class="mt-auto border-t border-white/20 pt-8">
+                        <p class="text-white/70 text-sm tracking-wide mb-2">Serene Heights Avenue, Prime Residential
+                            Zone</p>
+                        <p class="text-white text-lg font-light">+91 98765 43210</p>
+                        <p class="text-white text-base font-light mt-1">hello@sereneheights.com</p>
+                    </div>
+                </div>
+
+                <!-- Divider Line -->
+                <div class="w-full h-[1px] bg-white/20 mt-6"></div>
+            </div>
+        </nav>
+
+        <!-- Hero Content -->
+        <div class="relative h-screen flex items-center">
+            <div class="max-w-[1600px] mx-auto px-8 lg:px-16 w-full">
+                <div class="max-w-4xl">
+                    <!-- Main Heading -->
+                    <h2
+                        class="text-white text-6xl sm:text-7xl lg:text-8xl xl:text-9xl font-bold leading-[0.95] tracking-tight text-shadow mb-4 lg:mb-8 hero-title">
+                        Live<br>
+                        Above The<br>
+                        Ordinary*
+                    </h2>
+
+                    <!-- Subheading -->
+                    <p class="text-white/90 text-base lg:text-lg max-w-2xl mb-5 lg:mb-10 leading-relaxed hero-desc">
+                        A landmark residential tower offering thoughtfully planned 2, 3 & 4 BHK residences — designed
+                        for space, light, and serene city living.
+                    </p>
+
+                    <!-- CTA Button -->
+                    <button
+                        class="glass-btn glass-btn-hover !text-white !px-4 !py-[9px] !text-[11px] lg:!px-6 lg:!py-[13px] lg:!text-xs tracking-wide shadow-lg">
+                        View Apartments
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Right Overlay -->
+        <div class="absolute bottom-12 left-8 right-8 lg:left-auto lg:right-16 max-w-md">
+            <div class="flex items-center space-x-4 lg:space-x-6 mb-4">
+                <!-- Slider Controls -->
+                <button id="prevSlide"
+                    class="w-9 h-9 lg:w-12 lg:h-12 rounded-full border border-white/50 flex items-center justify-center text-white hover:text-white hover:bg-white/10 hover:border-white transition-all">
+                    <svg class="w-4 h-4 lg:w-5 lg:h-5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+
+                <!-- Progress Line -->
+                <div class="flex-1 h-[1px] bg-white/30 relative">
+                    <div id="progressBar"
+                        class="absolute left-0 top-0 h-full w-1/3 bg-white transition-all duration-300"></div>
+                </div>
+
+                <button id="nextSlide"
+                    class="w-9 h-9 lg:w-12 lg:h-12 rounded-full border border-white/50 flex items-center justify-center text-white hover:text-white hover:bg-white/10 hover:border-white transition-all">
+                    <svg class="w-4 h-4 lg:w-5 lg:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Description Text -->
+            <p class="text-white text-sm leading-relaxed slider-text text-center lg:text-left">
+                An address that blends modern architecture, everyday comfort, and long-term value.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="bg-[#F7FFF4] py-20 lg:py-32">
+        <div class="max-w-[1600px] mx-auto px-8 lg:px-16">
+
+            <!-- Heading -->
+            <!-- Heading -->
+            <div class="text-center mb-16 lg:mb-20">
+                <h2 class="dm-36 text-gray-900 leading-tight mb-4 max-w-5xl mx-auto">
+                    Serene Heights
+                </h2>
+                <p class="inter-semibold-18 max-w-3xl mx-auto">
+                    Serene Heights is a premium residential tower crafted for those who seek more than just a home. With
+                    elegant architecture, intelligent layouts, and carefully curated amenities, every residence is
+                    designed
+                    to elevate daily living.
+                </p>
+            </div>
+
+            <!-- Property Gallery -->
+            <div
+                class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 md:gap-[30px] mx-auto amenities-gallery">
+
+                <!-- 1st: 180x220 (was 160x200) -->
+                <div class="flex items-center justify-center">
+                    <div class="w-[140px] sm:w-[160px] md:w-[180px] h-[180px] sm:h-[200px] md:h-[220px]">
+                        <img src="Assets/AT 1.png" alt="Amenity 1"
+                            class="rounded-lg w-full h-full object-cover transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- 2nd: 180x260 (was 160x240) -->
+                <div class="flex items-center justify-center">
+                    <div class="w-[140px] sm:w-[160px] md:w-[180px] h-[180px] sm:h-[240px] md:h-[260px]">
+                        <img src="Assets/AT 2.png" alt="Amenity 2"
+                            class="rounded-lg w-full h-full object-cover transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- 3rd: 180x220 (was 160x200) -->
+                <div class="flex items-center justify-center">
+                    <div class="w-[140px] sm:w-[160px] md:w-[180px] h-[180px] sm:h-[200px] md:h-[220px]">
+                        <img src="Assets/AT 3.png" alt="Amenity 3"
+                            class="rounded-lg w-full h-full object-cover transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- 4th: 180x260 (was 160x240) -->
+                <div class="flex items-center justify-center">
+                    <div class="w-[140px] sm:w-[160px] md:w-[180px] h-[180px] sm:h-[240px] md:h-[260px]">
+                        <img src="Assets/AT 4.png" alt="Amenity 4"
+                            class="rounded-lg w-full h-full object-cover transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- 5th: 180x220 (was 160x200) -->
+                <div class="flex items-center justify-center">
+                    <div class="w-[140px] sm:w-[160px] md:w-[180px] h-[180px] sm:h-[200px] md:h-[220px]">
+                        <img src="Assets/AT 5.png" alt="Amenity 5"
+                            class="rounded-lg w-full h-full object-cover transition-all duration-300 group-hover:-translate-y-2 group-hover:shadow-2xl">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Who We Are Section -->
+    <section id="aboutUs" class="bg-[#EDFFED] py-20 lg:py-32">
+        <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+
+            <!-- Top Badge -->
+            <div class="flex justify-center mb-6">
+                <span class="section-badge">
+                    About Us
+                </span>
+            </div>
+
+            <!-- Main Heading -->
+            <div class="text-center mb-16 lg:mb-20">
+                <h2 class="dm-36 text-gray-900 leading-tight mb-4 max-w-5xl mx-auto">
+                    Every detail feels intentional and refined, shaped around light, openness, and ease, to support a
+                    quieter way of living
+                </h2>
+                <p class="inter-semibold-18 max-w-3xl mx-auto">
+                    Because where you live should support how you live.
+                </p>
+            </div>
+
+            <!-- Image Block (slideshow: fades between two images every 5s) -->
+            <div class="mb-16 lg:mb-24">
+                <div class="max-w-6xl mx-auto">
+                    <div class="relative w-full h-[340px] lg:h-[420px] about-slideshow">
+                        <img src="Assets/About Us 1.png" alt="About 1" class="about-slide active">
+                        <img src="Assets/About Us 2.png" alt="About 2" class="about-slide">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Split Content Row -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 mb-20 lg:mb-32 max-w-6xl mx-auto items-center">
+                <!-- Left: Bold Heading under image -->
+                <div>
+                    <h3 class="dm-32 text-gray-900 leading-tight">
+                        Designed to offer calm living in the middle of the city.
+                    </h3>
+                </div>
+
+                <!-- Right: Supporting Text -->
+                <div class="flex items-start">
+                    <p class="text-gray-800 text-base leading-relaxed font-medium">
+                        At Serene Heights, we combine market insight, design sensibility, and personalized guidance to
+                        help clients make confident property decisions.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 max-w-5xl mx-auto">
+
+                <!-- Stat 1 -->
+                <div class="text-center">
+                    <div class="text-4xl lg:text-5xl inter-bold text-gray-900 mb-3">
+                        12K+
+                    </div>
+                    <p class="text-gray-600 text-sm lg:text-base">
+                        Sq. Ft. Designed
+                    </p>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="text-center">
+                    <div class="text-4xl lg:text-5xl inter-bold text-gray-900 mb-3">
+                        6K+
+                    </div>
+                    <p class="text-gray-600 text-sm lg:text-base">
+                        Happy Homeowners
+                    </p>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="text-center">
+                    <div class="text-4xl lg:text-5xl inter-bold text-gray-900 mb-3">
+                        150+
+                    </div>
+                    <p class="text-gray-600 text-sm lg:text-base">
+                        Residential Units
+                    </p>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="text-center">
+                    <div class="text-4xl lg:text-5xl inter-bold text-gray-900 mb-3">
+                        100%
+                    </div>
+                    <p class="text-gray-600 text-sm lg:text-base">
+                        Client Satisfaction
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="bg-[#FFFFFF] py-20 lg:py-32">
+        <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+
+            <!-- Top Badge -->
+            <div class="flex justify-center mb-8">
+                <span class="section-badge">
+                    Testimonials
+                </span>
+            </div>
+
+            <!-- Main Heading -->
+            <!-- Main Heading & Subheading -->
+            <div class="text-center mb-16 lg:mb-20">
+                <h2 class="dm-36 text-gray-900 leading-tight mb-4 max-w-5xl mx-auto">
+                    What Residents Say About Living at Serene Heights
+                </h2>
+                <p class="inter-semibold-18 max-w-3xl mx-auto">
+                    Experiences shaped by space, comfort, and everyday ease.
+                </p>
+            </div>
+
+            <!-- Testimonial Container -->
+            <div class="relative max-w-5xl mx-auto">
+
+                <!-- Left Arrow -->
+                <button id="prevTestimonial"
+                    class="hidden lg:flex absolute left-0 top-1/2 -translate-y-1/2 -translate-x-12 xl:-translate-x-16 w-12 h-12 rounded-full bg-black items-center justify-center text-white hover:bg-gray-800 transition-all z-20">
+                    <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+
+                <!-- Testimonial Slides -->
+                <div class="testimonial-slider relative overflow-hidden rounded-2xl">
+
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                            <!-- Left Column: Image -->
+                            <div class="h-[260px] lg:h-[340px]">
+                                <img src="Assets/testi 1.png" alt="Resident testimonial"
+                                    class="w-full h-full object-cover">
+                            </div>
+
+                            <!-- Right Column: Testimonial -->
+                            <div class="relative p-5 lg:p-8 xl:p-10 flex flex-col justify-center bg-[#f5f0e8]">
+                                <!-- Testimonial Text -->
+                                <p
+                                    class="text-sm lg:text-base xl:text-lg text-gray-800 leading-relaxed mb-4 lg:mb-6 relative z-10">
+                                    "The moment we walked into the apartment, it felt right. The layout is open, the
+                                    rooms feel airy, and the overall atmosphere is calm — exactly what we were looking
+                                    for."
+                                </p>
+
+                                <!-- Client Info -->
+                                <div class="relative z-10">
+                                    <h4 class="text-base lg:text-lg font-bold text-gray-900 mb-1">
+                                        Aarav Mehta
+                                    </h4>
+                                    <p class="text-gray-600 text-xs">
+                                        Resident, 3 BHK
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-slide">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                            <!-- Left Column: Image -->
+                            <div class="h-[260px] lg:h-[340px]">
+                                <img src="Assets/testi 2.png" alt="Resident testimonial"
+                                    class="w-full h-full object-cover">
+                            </div>
+
+                            <!-- Right Column: Testimonial -->
+                            <div class="relative p-5 lg:p-8 xl:p-10 flex flex-col justify-center bg-[#f5f0e8]">
+                                <!-- Testimonial Text -->
+                                <p
+                                    class="text-sm lg:text-base xl:text-lg text-gray-800 leading-relaxed mb-4 lg:mb-6 relative z-10">
+                                    "Living here has been transformative for our family. The amenities are world-class,
+                                    the neighbors are wonderful, and every detail has been thoughtfully designed. It
+                                    truly feels like home."
+                                </p>
+
+                                <!-- Client Info -->
+                                <div class="relative z-10">
+                                    <h4 class="text-base lg:text-lg font-bold text-gray-900 mb-1">
+                                        Priya Sharma
+                                    </h4>
+                                    <p class="text-gray-600 text-xs">
+                                        Resident, 4 BHK
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-slide">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                            <!-- Left Column: Image -->
+                            <div class="h-[260px] lg:h-[340px]">
+                                <img src="Assets/testi 3.png" alt="Resident testimonial"
+                                    class="w-full h-full object-cover">
+                            </div>
+
+                            <!-- Right Column: Testimonial -->
+                            <div class="relative p-5 lg:p-8 xl:p-10 flex flex-col justify-center bg-[#f5f0e8]">
+                                <!-- Testimonial Text -->
+                                <p
+                                    class="text-sm lg:text-base xl:text-lg text-gray-800 leading-relaxed mb-4 lg:mb-6 relative z-10">
+                                    "The investment value speaks for itself, but what surprised us most was the quality
+                                    of construction and attention to detail. Serene Heights has exceeded our
+                                    expectations in every way."
+                                </p>
+
+                                <!-- Client Info -->
+                                <div class="relative z-10">
+                                    <h4 class="text-base lg:text-lg font-bold text-gray-900 mb-1">
+                                        Rajesh Kumar
+                                    </h4>
+                                    <p class="text-gray-600 text-xs">
+                                        Resident, 2 BHK
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Arrow -->
+                <button id="nextTestimonial"
+                    class="hidden lg:flex absolute right-0 top-1/2 -translate-y-1/2 translate-x-12 xl:translate-x-16 w-12 h-12 rounded-full bg-black items-center justify-center text-white hover:bg-gray-800 transition-all z-20">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="flex justify-center items-center gap-2 mt-10 lg:mt-12">
+                <button class="testimonial-dot active" data-index="0"></button>
+                <button class="testimonial-dot" data-index="1"></button>
+                <button class="testimonial-dot" data-index="2"></button>
+            </div>
+
+            <!-- Mobile Arrow Controls -->
+            <div class="flex lg:hidden justify-center items-center gap-4 mt-8">
+                <button id="prevTestimonialMobile"
+                    class="w-12 h-12 rounded-full border-2 border-gray-300 flex items-center justify-center text-gray-600">
+                    <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+                <button id="nextTestimonialMobile"
+                    class="w-12 h-12 rounded-full border-2 border-gray-300 flex items-center justify-center text-gray-600">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Floor Plans Section -->
+    <section id="floorPlans" class="bg-[#FFFFFF] py-20 lg:py-32">
+        <div class="max-w-[1200px] mx-auto px-8 lg:px-16">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-12 lg:mb-16">
+                <div class="flex justify-center mb-6">
+                    <span class="section-badge">
+                        Floor Plans
+                    </span>
+                </div>
+                <h2 class="dm-36 text-gray-900 leading-tight mb-4 max-w-5xl mx-auto">
+                    Homes Designed Around Real Living
+                </h2>
+                <p class="inter-semibold-18 max-w-3xl mx-auto">
+                    Choose from spacious 2, 3 & 4 BHK residences, each planned to offer comfort, light, and flexibility
+                    for modern lifestyles.
+                </p>
+            </div>
+
+            <!-- Sticky Vertical Stack Container -->
+            <div class="flex flex-col gap-8 max-w-4xl mx-auto pb-20">
+
+                <!-- 2 BHK Card -->
+                <div class="sticky top-24 z-10">
+                    <div class="bg-[#faf8f5] rounded-2xl overflow-hidden shadow-lg border-transparent">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                            <!-- Floor Plan Image -->
+                            <div class="p-5 lg:p-8 flex items-center justify-center bg-[#f5f3ed]">
+                                <img src="Assets/2 BHK Plan.png" alt="2 BHK Floor Plan" class="w-full h-auto max-w-xs">
+                            </div>
+
+                            <!-- Content -->
+                            <div class="p-5 lg:p-8 flex flex-col justify-center bg-[#faf8f5]">
+                                <h3 class="text-xl lg:text-2xl font-bold text-gray-900 mb-3">
+                                    2 BHK Residences
+                                </h3>
+                                <p class="text-gray-600 text-sm lg:text-base leading-relaxed mb-5">
+                                    Efficiently-planned homes that balance openness and privacy. Ideal for professionals
+                                    and small families.
+                                </p>
+                                <a href="#"
+                                    class="group inline-flex items-center text-[#008832] text-sm font-medium underline underline-offset-4 hover:text-black hover:tracking-wide transition-all duration-300 w-fit">
+                                    Learn More
+                                    <svg class="w-4 h-4 ml-1.5 transition-transform duration-300 group-hover:translate-x-1"
+                                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 BHK Card -->
+                <div class="sticky top-28 z-20">
+                    <div class="bg-[#faf8f5] rounded-2xl overflow-hidden shadow-lg">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                            <!-- Floor Plan Image -->
+                            <div class="p-5 lg:p-8 flex items-center justify-center bg-[#f5f3ed] order-1 lg:order-2">
+                                <img src="Assets/3 bhk plan.png" alt="3 BHK Floor Plan" class="w-full h-auto max-w-xs">
+                            </div>
+
+                            <!-- Content -->
+                            <div class="p-5 lg:p-8 flex flex-col justify-center bg-[#faf8f5] order-2 lg:order-1">
+                                <h3 class="text-xl lg:text-2xl font-bold text-gray-900 mb-3">
+                                    3 BHK Residences
+                                </h3>
+                                <p class="text-gray-600 text-sm lg:text-base leading-relaxed mb-5">
+                                    Well-proportioned layouts offering generous living spaces for growing families and
+                                    everyday comfort.
+                                </p>
+                                <a href="#"
+                                    class="group inline-flex items-center text-[#008832] text-sm font-medium underline underline-offset-4 hover:text-black hover:tracking-wide transition-all duration-300 w-fit">
+                                    Learn More
+                                    <svg class="w-4 h-4 ml-1.5 transition-transform duration-300 group-hover:translate-x-1"
+                                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 BHK Card -->
+                <div class="sticky top-32 z-30">
+                    <div class="bg-[#faf8f5] rounded-2xl overflow-hidden shadow-lg">
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                            <!-- Floor Plan Image -->
+                            <div class="p-5 lg:p-8 flex items-center justify-center bg-[#f5f3ed]">
+                                <img src="Assets/4 bhk plan.png" alt="4 BHK Floor Plan" class="w-full h-auto max-w-xs">
+                            </div>
+
+                            <!-- Content -->
+                            <div class="p-5 lg:p-8 flex flex-col justify-center bg-[#faf8f5]">
+                                <h3 class="text-xl lg:text-2xl font-bold text-gray-900 mb-3">
+                                    4 BHK Residences
+                                </h3>
+                                <p class="text-gray-600 text-sm lg:text-base leading-relaxed mb-5">
+                                    Expansive homes designed for privacy, premium living, and a sense of quiet luxury.
+                                </p>
+                                <a href="#"
+                                    class="group inline-flex items-center text-[#008832] text-sm font-medium underline underline-offset-4 hover:text-black hover:tracking-wide transition-all duration-300 w-fit">
+                                    Learn More
+                                    <svg class="w-4 h-4 ml-1.5 transition-transform duration-300 group-hover:translate-x-1"
+                                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Founders Section -->
+    <section class="bg-[#FFFCF1] py-20 lg:py-32">
+        <div class="max-w-[1200px] mx-auto px-8 lg:px-16">
+
+            <!-- Section Heading -->
+            <div class="text-center mb-16 lg:mb-20">
+                <div class="flex justify-center mb-6">
+                    <span class="section-badge">
+                        Founders
+                    </span>
+                </div>
+                <h2 class="dm-36 text-gray-900 leading-tight mb-4 max-w-5xl mx-auto">
+                    The People Behind Serene Heights
+                </h2>
+                <p class="inter-semibold-18 max-w-3xl mx-auto">
+                    Driven by clarity, craftsmanship, and a long-term vision for urban living.
+                </p>
+            </div>
+
+            <!-- Founders Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 max-w-4xl mx-auto">
+
+                <!-- Founder Card 1 -->
+                <div class="group relative max-w-sm mx-auto w-full">
+
+                    <!-- Portrait Image -->
+                    <div
+                        class="bg-white rounded-3xl overflow-hidden mb-6 shadow-sm h-[280px] sm:h-[320px] lg:h-[380px] w-full">
+                        <img src="Assets/founder 1.png" alt="Aarav Shah" class="w-full h-full object-cover object-top">
+                    </div>
+
+                    <!-- Founder Info and Arrow -->
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-xl lg:text-2xl font-bold text-gray-900 mb-1">
+                                Aarav Shah
+                            </h3>
+                            <p class="text-gray-700 text-sm lg:text-base">
+                                Co-Founder & Managing Director
+                            </p>
+                        </div>
+
+                        <!-- Arrow Icon Button -->
+                        <button
+                            class="w-10 h-10 flex-shrink-0 rounded-full bg-black flex items-center justify-center text-white hover:bg-gray-800 transition-all duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Founder Card 2 -->
+                <div class="group relative max-w-sm mx-auto w-full">
+
+                    <!-- Portrait Image -->
+                    <div
+                        class="bg-white rounded-3xl overflow-hidden mb-6 shadow-sm h-[280px] sm:h-[320px] lg:h-[380px] w-full">
+                        <img src="Assets/Founder 2.png" alt="Rohan Mehta" class="w-full h-full object-cover object-top">
+                    </div>
+
+                    <!-- Founder Info and Arrow -->
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-xl lg:text-2xl font-bold text-gray-900 mb-1">
+                                Rohan Mehta
+                            </h3>
+                            <p class="text-gray-700 text-sm lg:text-base">
+                                Co-Founder & Head of Strategy
+                            </p>
+                        </div>
+
+                        <!-- Arrow Icon Button -->
+                        <button
+                            class="w-10 h-10 flex-shrink-0 rounded-full bg-black flex items-center justify-center text-white hover:bg-gray-800 transition-all duration-300">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Schedule a Visit Section -->
+    <section class="bg-white py-[25px] flex justify-center items-center px-4 overflow-hidden">
+        <a href="#" class="group transition-opacity hover:opacity-80 inline-block text-center max-w-full">
+            <h2 class="text-black text-3xl sm:text-4xl md:text-[56px] font-bold border-b-[3px] border-black pb-1 leading-tight break-words"
+                style="font-family: 'Playfair Display', serif;">
+                Schedule a Visit
+            </h2>
+        </a>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-[#E5FFEF] py-16 lg:py-20">
+        <div class="max-w-[1400px] mx-auto px-8 lg:px-16">
+
+            <!-- Footer Content Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-16 mb-16">
+
+                <!-- Column 1: Brand & Subscription -->
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                        Serene*Heights
+                    </h2>
+                    <p class="text-gray-800 text-sm leading-relaxed mb-6">
+                        A thoughtfully designed residential tower offering spacious 2, 3 & 4 BHK homes, created for
+                        modern urban living with a sense of calm and balance.
+                    </p>
+
+                    <!-- Email Subscription -->
+                    <form id="subscribeForm" class="relative max-w-full">
+                        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                            <input type="email" required placeholder="Email Address"
+                                class="w-full sm:flex-1 px-5 py-3 rounded-full border border-gray-300 bg-white text-sm focus:outline-none focus:border-gray-900 transition-colors" />
+                            <button type="submit" id="subscribeBtn"
+                                class="w-full sm:w-auto bg-black text-white px-8 py-3 rounded-full text-sm font-medium hover:bg-gray-800 transition-colors whitespace-nowrap">
+                                Subscribe
+                            </button>
+                        </div>
+                        <p id="subscribeMsg"
+                            class="absolute left-0 -bottom-7 text-sm font-medium text-[#008832] opacity-0 transition-opacity duration-300">
+                            Thank you for subscribing!
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Column 2: Company -->
+                <div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-6">
+                        Company
+                    </h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-800 hover:text-gray-900 transition-colors text-sm">About Us</a>
+                        </li>
+                        <li><a href="#" class="text-gray-800 hover:text-gray-900 transition-colors text-sm">Our Team</a>
+                        </li>
+                        <li><a href="#" class="text-gray-800 hover:text-gray-900 transition-colors text-sm">Careers</a>
+                        </li>
+                        <li><a href="#" class="text-gray-800 hover:text-gray-900 transition-colors text-sm">Support</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact -->
+                <div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-6">
+                        Contact
+                    </h4>
+                    <ul class="space-y-4 mb-6">
+                        <li class="text-gray-800 text-sm">
+                            <span class="font-semibold text-gray-900">Phone:</span><br>
+                            +91 98765 43210
+                        </li>
+                        <li class="text-gray-800 text-sm">
+                            <span class="font-semibold text-gray-900">Email:</span><br>
+                            hello@sereneheights.com
+                        </li>
+                        <li class="text-gray-800 text-sm leading-relaxed">
+                            <span class="font-semibold text-gray-900">Address:</span><br>
+                            Serene Heights Avenue,<br>
+                            Prime Residential Zone, India
+                        </li>
+                    </ul>
+
+                    <!-- Social Icons -->
+                    <div class="flex items-center gap-3">
+                        <a href="https://www.linkedin.com/in/onto-vivek-kadam/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-700 hover:bg-gray-400 transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/onto-vivek-kadam/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-700 hover:bg-gray-400 transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/onto-vivek-kadam/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-700 hover:bg-gray-400 transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/onto-vivek-kadam/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="w-10 h-10 rounded-full bg-gray-300 flex items-center justify-center text-gray-700 hover:bg-gray-400 transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Divider -->
+            <div class="w-full h-[1px] bg-gray-400 mb-8"></div>
+
+            <!-- Bottom Bar -->
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6 md:gap-4">
+                <!-- Copyright -->
+                <p class="text-gray-800 text-sm text-center md:text-left">
+                    © 2026 Serene Heights. All rights reserved.
+                </p>
+
+                <!-- Legal Links -->
+                <div class="flex flex-col md:flex-row items-center gap-4 md:gap-8 mt-2 md:mt-0">
+                    <div class="flex items-center justify-center gap-6 md:gap-8">
+                        <a href="#" class="text-gray-800 hover:text-gray-900 transition-colors text-sm text-center">
+                            Terms of Service
+                        </a>
+                        <a href="#" class="text-gray-800 hover:text-gray-900 transition-colors text-sm text-center">
+                            Privacy Policy
+                        </a>
+                    </div>
+                    <a href="https://www.linkedin.com/in/onto-vivek-kadam/" target="_blank" rel="noopener noreferrer"
+                        class="text-gray-800 hover:text-gray-900 transition-colors text-sm text-center">
+                        💖By Vivek💖
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <!-- Custom Cursor DOM Structure -->
+    <div class="custom-cursor-dot"></div>
+
+    <!-- External JavaScript Libraries -->
+    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

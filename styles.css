@@ -1,0 +1,398 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    /* Hide the default cursor so we can use our custom one */
+    cursor: none;
+}
+
+/* Custom Text Selection Highlight */
+::selection {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+::-moz-selection {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Custom Cursor Styles */
+.custom-cursor-dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #000000;
+    pointer-events: none;
+    /* Crucial so it doesn't block clicks */
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    /* Center dot exact to mouse coords */
+    transition: width 0.3s, height 0.3s, background-color 0.3s;
+}
+
+/* On hover classes to scale elements up when mousing over interactables */
+.custom-cursor-hover .custom-cursor-dot {
+    width: 48px;
+    height: 48px;
+    background-color: #ffffff;
+    mix-blend-mode: difference;
+}
+
+/* Make cursor visible inverted on Hero specific section because of dark bg */
+#heroSection {
+    cursor: none;
+}
+
+.cursor-invert .custom-cursor-dot {
+    background-color: #ffffff;
+}
+
+.cursor-invert.custom-cursor-hover .custom-cursor-dot {
+    background-color: #ffffff;
+    mix-blend-mode: difference;
+}
+
+/* Prevent cursor from acting weird on links/buttons that normally show standard cursor */
+a,
+button,
+input {
+    cursor: none;
+}
+
+/* Lenis Smooth Scroll Styles */
+html.lenis,
+html.lenis body {
+    height: auto;
+}
+
+.lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+    overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+    pointer-events: none;
+}
+
+
+/* Custom typography and component styles requested */
+.hero-title {
+    font-family: 'Montserrat', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 82px !important;
+    line-height: 1.1 !important;
+}
+
+.hero-desc {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+}
+
+.slider-text {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+}
+
+.nav-link {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 400 !important;
+    font-size: 14px !important;
+}
+
+
+.about-slideshow {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+}
+
+.about-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.about-slide.active {
+    opacity: 1;
+    transform: scale(1.05);
+    /* Slight scale for effect */
+    transition: opacity 1s ease-in-out, transform 8s linear;
+}
+
+/* About section specific styles */
+.dm-36 {
+    font-family: 'DM Sans', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 36px !important;
+    line-height: 1.15 !important;
+}
+
+.inter-semibold-18 {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 18px !important;
+    color: #008832 !important;
+}
+
+.dm-32 {
+    font-family: 'DM Sans', sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 32px !important;
+    line-height: 1.1 !important;
+}
+
+.inter-bold {
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 700 !important;
+}
+
+.text-shadow {
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Testimonials Slider Styles */
+.testimonial-slider {
+    position: relative;
+    width: 100%;
+}
+
+.testimonial-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    pointer-events: none;
+}
+
+.testimonial-slide.active {
+    position: relative;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Floor Plan Cards - Sticky Stacking handled via Tailwind classes in HTML */
+
+/* Section Title Badge Styles */
+.section-badge {
+    background-color: #227F00;
+    color: #ffffff;
+    display: inline-block;
+    padding: 12px 32px;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+}
+
+/* Glass Fluid Button Styles */
+.glass-btn {
+    /* Base settings - user tweakable */
+    --glass-bg: rgba(45, 80, 22, 0.25);
+    /* Background color & opacity */
+    --glass-border: rgba(255, 255, 255, 0.4);
+    /* Border color & opacity */
+    --glass-blur: 12px;
+    /* Blur intensity */
+    --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    /* Shadow definition */
+    --glass-text: #2d5016;
+    /* Text color */
+
+    /* Structure */
+    display: inline-block;
+    padding: 12px 32px;
+    border-radius: 9999px;
+    /* Full pill shape */
+    font-size: 0.875rem;
+    /* 14px */
+    font-weight: 500;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+
+    /* Glass Effect Application */
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    color: var(--glass-text);
+
+    /* Fluid Transition */
+    transition: background-color 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease, color 0.4s ease;
+}
+
+/* Hover Effect - Enabled ONLY for .glass-btn-hover */
+.glass-btn-hover:hover {
+    background: rgba(45, 80, 22, 0.35);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.25);
+    border-color: rgba(255, 255, 255, 0.6);
+    transform: translateY(-1px);
+}
+
+.glass-btn-hover::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right,
+            transparent,
+            rgba(255, 255, 255, 0.2),
+            transparent);
+    transform: skewX(-25deg);
+    transition: 0.5s;
+    pointer-events: none;
+}
+
+.glass-btn-hover:hover::before {
+    left: 150%;
+    transition: 0.7s;
+}
+
+
+
+/* Testimonial Indicators (Apple-style pill gliders) */
+.testimonial-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background-color: #d1d5db;
+    /* gray-300 */
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    border: none;
+    margin: 0 4px;
+}
+
+.testimonial-dot.active {
+    width: 24px;
+    /* Expands to a pill */
+    background-color: #2d5016;
+    /* Our main green */
+}
+
+/* Split Text Animation Styles */
+.word,
+.char {
+    display: inline-block;
+    vertical-align: top;
+    /* Fix layout shifts */
+}
+
+.split-line {
+    overflow: hidden;
+}
+
+/* Overlap Reveal Effect for sections after Hero */
+body>section:not(#heroSection),
+body>footer {
+    position: relative;
+    z-index: 10;
+}
+
+body>section:nth-of-type(2) {
+    box-shadow: 0 -30px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* --- Mobile Responsiveness Fixes --- */
+@media (max-width: 768px) {
+
+    /* Reduce huge hero font size */
+    .hero-title {
+        font-size: clamp(32px, 12vw, 48px) !important;
+        line-height: 1.1 !important;
+        word-break: break-word !important;
+        overflow-wrap: break-word !important;
+    }
+
+    /* Reduce hero description text */
+    .hero-desc {
+        font-size: 14px !important;
+    }
+
+    /* Section Headings */
+    .dm-36 {
+        font-size: 28px !important;
+        line-height: 1.2 !important;
+    }
+
+    .dm-32 {
+        font-size: 24px !important;
+        line-height: 1.2 !important;
+    }
+
+    /* Subheadings / Paragraphs */
+    .inter-semibold-18 {
+        font-size: 15px !important;
+    }
+
+    .slider-text {
+        font-size: 12px !important;
+    }
+
+    /* Optimize slider sizing for small mobile screens. */
+    .about-slideshow {
+        max-height: 250px !important;
+    }
+
+    /* Hero section 100 viewport height fix */
+    #heroSection,
+    #heroSection>.relative,
+    .hero-slide {
+        height: 100vh !important;
+        height: 100dvh !important;
+    }
+
+    /* Amenities section order change */
+    .amenities-gallery>div:nth-child(2) {
+        order: 3;
+    }
+
+    .amenities-gallery>div:nth-child(3) {
+        order: 2;
+    }
+
+    /* Disable custom cursor on mobile */
+    body,
+    a,
+    button,
+    input {
+        cursor: auto !important;
+    }
+
+    .custom-cursor-dot {
+        display: none !important;
+    }
+
+    #heroSection {
+        cursor: auto !important;
+    }
+}
